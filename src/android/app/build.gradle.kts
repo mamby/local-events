@@ -152,12 +152,12 @@ dependencies {
             because("Keep the app and AndroidX Test runtime classpaths on a compatible version.")
         }
     }
-    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     val androidKitBom = platform("net.mamby.androidkit:bom:${providers.gradleProperty("androidKitVersion").get()}")
     val lifecycleVersion = "2.11.1"
     val media3Version = "1.11.1"
     val navigationVersion = "2.10.2"
-    val ktorVersion = "3.6.1"
+    val ktorVersion = "3.6.2"
     val coilVersion = "3.6.3"
 
     implementation(composeBom)
@@ -168,7 +168,7 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.14.0-alpha03")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.compose.animation:animation")
-    implementation("androidx.compose.foundation:foundation:1.13.0")
+    implementation("androidx.compose.foundation:foundation:1.13.1")
     implementation("androidx.compose.material3:material3:1.5.0")
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-text")
@@ -191,9 +191,9 @@ dependencies {
     implementation("io.coil-kt.coil3:coil-network-ktor3:$coilVersion")
     implementation("io.coil-kt.coil3:coil-svg:$coilVersion")
 
-    implementation("com.google.dagger:hilt-android:2.60.1")
-    ksp("com.google.dagger:hilt-compiler:2.60.1")
-    kspAndroidTest("com.google.dagger:hilt-compiler:2.60.1")
+    implementation("com.google.dagger:hilt-android:2.61")
+    ksp("com.google.dagger:hilt-compiler:2.61")
+    kspAndroidTest("com.google.dagger:hilt-compiler:2.61")
 
     implementation("io.ktor:ktor-client-android:$ktorVersion")
     implementation("io.ktor:ktor-client-content-negotiation:$ktorVersion")
@@ -215,5 +215,5 @@ dependencies {
     androidTestImplementation("androidx.test:rules:1.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
-    androidTestImplementation("com.google.dagger:hilt-android-testing:2.60.1")
+    androidTestImplementation("com.google.dagger:hilt-android-testing:2.61")
 }
