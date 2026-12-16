@@ -148,6 +148,9 @@ androidComponents {
 
 dependencies {
     constraints {
+        add("ksp", "org.jetbrains.kotlin:kotlin-metadata-jvm:2.5.0") {
+            because("Hilt must read Kotlin 2.5 metadata during component generation.")
+        }
         implementation("androidx.concurrent:concurrent-futures:1.3.0") {
             because("Keep the app and AndroidX Test runtime classpaths on a compatible version.")
         }
@@ -158,7 +161,7 @@ dependencies {
     val media3Version = "1.11.1"
     val navigationVersion = "2.10.2"
     val ktorVersion = "3.6.2"
-    val coilVersion = "3.6.3"
+    val coilVersion = "3.7.0"
 
     implementation(composeBom)
     implementation(androidKitBom)
@@ -173,7 +176,7 @@ dependencies {
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-text")
     implementation("androidx.compose.ui:ui-tooling-preview")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.core:core-splashscreen:1.2.0")
     implementation("androidx.datastore:datastore-preferences:1.3.0")
     implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
